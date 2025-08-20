@@ -1,6 +1,7 @@
 gradio
 requests
 sentence-transformers
+pymilvus
 faiss-cpu
 python-docx
 pydantic
